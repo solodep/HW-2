@@ -1,0 +1,55 @@
+{
+  "accounts": [
+    {
+      "id": "23eec619-675f-4e43-9148-28a4c08b424c",
+      "name": "Основной",
+      "balance": 0.0
+    },
+    {
+      "id": "506118c3-9f5c-4d56-956c-e5b6432a9b8c",
+      "name": "НЗ",
+      "balance": 0.0
+    }
+  ],
+  "categories": [
+    {
+      "id": "8dbac327-6562-4bda-9339-e2299ecc6278",
+      "type": "Income",
+      "name": "Зарплата"
+    },
+    {
+      "id": "7419fd77-062b-4210-825a-df5d2dca41b0",
+      "type": "Expense",
+      "name": "Еда"
+    }
+  ],
+  "operations": [
+    {
+      "id": "a4c5ab8e-05eb-4c02-9e0d-384790fdd8cd",
+      "type": "Income",
+      "bankAccountId": "23eec619-675f-4e43-9148-28a4c08b424c",
+      "categoryId": "8dbac327-6562-4bda-9339-e2299ecc6278",
+      "amount": 5000.0,
+      "date": "2025-11-04T20:28:34.848140Z",
+      "description": "ЗП"
+    },
+    {
+      "id": "31024907-9d5c-4917-8f0e-ccd9e7744840",
+      "type": "Expense",
+      "bankAccountId": "23eec619-675f-4e43-9148-28a4c08b424c",
+      "categoryId": "7419fd77-062b-4210-825a-df5d2dca41b0",
+      "amount": 650.5,
+      "date": "2025-11-04T20:28:34.848156Z",
+      "description": "Обед"
+    },
+    {
+      "id": "8dcfa602-b718-46bb-821e-212d7f3a69ef",
+      "type": "Expense",
+      "bankAccountId": "506118c3-9f5c-4d56-956c-e5b6432a9b8c",
+      "categoryId": "7419fd77-062b-4210-825a-df5d2dca41b0",
+      "amount": 1200.0,
+      "date": "2025-11-04T20:28:34.848158Z",
+      "description": "Закупка"
+    }
+  ]
+}
